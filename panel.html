@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Dükkân paneli</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 20c-7 0-9-7-7-15 3 2 4 4 7 0 3 4 4 2 7 0 2 8 0 15-7 15z' fill='%23d8392b'/><path d='M16 19v11' stroke='%232f7a3c' stroke-width='3'/></svg>">
+  <script type="module" crossorigin src="./assets/panel-DQn_iKQH.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/sekil-CNw-Adc7.js">
+  <link rel="modulepreload" crossorigin href="./assets/dizilim-ClJ-R4FT.js">
+  <link rel="modulepreload" crossorigin href="./assets/kayit-CDkqeA1E.js">
+  <link rel="modulepreload" crossorigin href="./assets/resim-0fl9U7uh.js">
+  <link rel="modulepreload" crossorigin href="./assets/siparis-B_Mlhfr5.js">
+  <link rel="stylesheet" crossorigin href="./assets/panel-BmnHKH-E.css">
+  <link rel="stylesheet" crossorigin href="./assets/vitrin-IqK0TjSH.css">
+</head>
+<body>
+<header class="ust">
+  <p class="dukkan" id="ad"></p>
+  <a class="yan" id="site" target="_blank" rel="noopener">Siteyi gör</a>
+  <button class="yan" id="cik" hidden>Çıkış yap</button>
+  <h1>Dükkân paneli</h1>
+  <p class="deneme"><b>Bu bir deneme.</b> Siz değiştirene kadar fiyatlar örnektir. Kaydettikleriniz dükkânınızın sitesinde herkese görünür; açık duran sayfa yenilenince değişir.</p>
+</header>
+<form id="giris" hidden>
+  <h2>Giriş yapın</h2>
+  <label for="eposta">E-posta</label>
+  <input id="eposta" name="eposta" type="email" required autocomplete="username">
+  <label for="sifre">Şifre</label>
+  <input id="sifre" name="sifre" type="password" required autocomplete="current-password">
+  <p class="hata" id="giris-hata" role="alert"></p>
+  <button class="ana">Giriş yap</button>
+  <p class="kucuk">Hesabınız yoksa ya da şifrenizi unuttuysanız size bu adresi veren kişiye yazın.</p>
+</form>
+<div id="yukle" hidden><p role="status"></p><button id="yeniden" hidden>Yeniden dene</button></div>
+<nav hidden aria-label="Bölümler"><a href="#bugun">Bugün</a><a href="#fiyat">Fiyatlar</a><a href="#teslimat">Teslimat</a><a href="#iste">Çiçek iste</a></nav>
+<main hidden>
+  <section id="bugun">
+    <h2>Bugün ne yok?</h2>
+    <p>Kapattığınız ürün, siz yeniden açana kadar sitede ve hazır buketlerde görünmez. Yalnızca bir renk yoksa o renge dokunun.</p>
+    <p class="uyari" id="hepsi" role="status"></p>
+    <ul id="urunler"></ul>
+  </section>
+  <div>
+    <section id="fiyat">
+      <h2>Fiyatlar</h2>
+      <p>Çiçeklerde dal başına, süslerde tane başına, tam lira.</p>
+      <ul id="fiyatlar"></ul>
+    </section>
+    <section id="teslimat">
+      <h2>Teslimat</h2>
+      <label for="bolge">Nerelere götürüyorsunuz?</label>
+      <input id="bolge" maxlength="120" autocomplete="off" enterkeyhint="done" placeholder="Örneğin Kadıköy ve Üsküdar" aria-describedby="bolge-not">
+      <p class="kucuk" id="bolge-not">Müşteri adresini yazarken görür. Boş bırakırsanız sitede bölge yazmaz.</p>
+    </section>
+    <section id="iste">
+      <h2>Çiçek iste</h2>
+      <p>Listede olmayan bir çiçek hemen eklenemez. <b>Önce 3 boyutlu modelinin hazırlanması gerekir.</b></p>
+      <form id="form">
+        <label for="istek-ad">Çiçeğin adı</label>
+        <input id="istek-ad" name="ad" maxlength="40" required autocomplete="off" placeholder="Örneğin Lisyantus">
+        <label for="istek-renk">Renkleri (isteğe bağlı)</label>
+        <input id="istek-renk" name="renk" maxlength="60" autocomplete="off">
+        <label for="istek-not">Notunuz (isteğe bağlı)</label>
+        <textarea id="istek-not" name="not" rows="2" maxlength="200"></textarea>
+        <p class="hata" id="istek-hata" role="alert"></p>
+        <button class="ana">Bekleyenlere ekle</button>
+        <p class="kucuk">İsteğiniz listenizde bekler, müşteriler görmez. Kimseye bildirim gitmez.</p>
+      </form>
+      <h3>Bekleyen istekler</h3>
+      <ul id="istekler"></ul>
+    </section>
+  </div>
+</main>
+<div class="kayit" id="kayit" hidden>
+  <p id="durum" role="status"></p>
+  <button id="geri" hidden>Geri al</button>
+  <button id="simdi" hidden>Kaydet</button>
+</div>
+</body>
+</html>

@@ -1,0 +1,1 @@
+var e=(e,t)=>`./kafa/${e}-${t}.webp`;export{e as t};
