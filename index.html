@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Buketini kur</title>
+<meta name="description" content="Çiçeklerini seç, buketini 3 boyutlu olarak kur, kartını yaz ve çiçekçine gönder.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 20c-7 0-9-7-7-15 3 2 4 4 7 0 3 4 4 2 7 0 2 8 0 15-7 15z' fill='%23d8392b'/><path d='M16 19v11' stroke='%232f7a3c' stroke-width='3'/></svg>">
+  <script type="module" crossorigin src="./assets/index-CIf_CS_Z.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/siparis-B4gwZYSe.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-DWDcHsiG.css">
+</head>
+<body>
+<div class="cerceve" aria-hidden="true"></div>
+<main class="vitrin" id="vitrin" hidden>
+  <header class="ust">
+    <a class="dukkan" href="#ust" data-dukkan></a>
+    <nav aria-label="Sayfa"><a href="#nasil">Nasıl çalışır</a><a href="#hazir">Hazır buketler</a><a href="#surpriz-not">Sürpriz not</a><a href="#fiyat">Fiyatlar</a></nav>
+    <a class="ana" href="#kur">Buketini kur</a>
+  </header>
+  <section class="hero" id="ust">
+    <div class="kenar sol" aria-hidden="true"><img src="./dal/sakayik-pembe.webp" alt=""><img src="./dal/lavanta-mor.webp" alt=""><img src="./dal/papatya-beyaz.webp" alt=""></div>
+    <div class="kenar sag" aria-hidden="true"><img src="./dal/okaliptus-gumus.webp" alt=""><img src="./dal/ortanca-mavi.webp" alt=""><img src="./dal/lale-sari.webp" alt=""></div>
+    <div class="soz">
+      <h1>Buketini <br>dal dal <br><em>kendin kur.</em></h1>
+      <p>Çiçekleri sen seç, buket gözünün önünde büyüsün. Notunu yaz, WhatsApp’tan gönder.</p>
+      <a class="ana" href="#kur">Buketini kur</a>
+      <a class="yan" href="#hazir">Hazır buketlere bak</a>
+    </div>
+    <div class="deneme">
+      <div class="yuva" id="yuva"><canvas id="tuval" role="img" aria-label="Buketin 3 boyutlu görünümü. Aynı değişiklikleri çiçek listesinden de yapabilirsin."></canvas></div>
+      <p class="toplam" id="toplam" aria-live="polite">Çiçekler hazırlanıyor</p>
+      <div class="ekle" id="hizli" role="group" aria-label="Bukete çiçek ekle"></div>
+    </div>
+  </section>
+
+  <section class="bolum" id="nasil">
+    <h2 data-gor>Sen seç. <br>Biz bağlayalım.</h2>
+    <ol class="adimlar">
+      <li data-gor style="--i:0"><div class="kutu demet" aria-hidden="true"><img src="./dal/gul-seftali.webp" alt=""><img src="./dal/papatya-beyaz.webp" alt=""><img src="./dal/sakayik-mercan.webp" alt=""><img src="./dal/okaliptus-gumus.webp" alt=""></div><h3>Dal dal seç</h3><p>Güller, laleler, biraz okaliptüs. Rengini ve sayısını sen belirle.</p></li>
+      <li data-gor style="--i:1"><div class="kutu foto" aria-hidden="true"><img alt="" data-foto="1"></div><h3>Buketini gör</h3><p>Her dal bukete girer. Çevir, yerini değiştir, kâğıdını, kurdelesini, süslerini seç.</p></li>
+      <li data-gor style="--i:2"><div class="kutu" aria-hidden="true"><div class="fis"><b>Siparişin</b><ul id="fis"></ul></div></div><h3>WhatsApp’tan gönder</h3><p>Tarifin, notun ve teslimat bilgilerin hazır bir mesaja dönüşür. Göndermek sana kalır.</p></li>
+    </ol>
+  </section>
+
+  <section class="bolum" id="hazir">
+    <h2 data-gor>Acelen varsa <br>hazırı var.</h2>
+    <p class="giris">Birini seç, istersen üstünde oyna.</p>
+    <ul class="hazir-kart" id="hazir-kart"></ul>
+  </section>
+
+  <section class="bolum" id="surpriz-not">
+    <div class="pano">
+      <div><h2 data-gor>Notun gözünün <br>önünde yazılsın.</h2>
+        <p>Buketin yola çıkmadan bir link gönder. Açtığında çiçekler bir bir açar, notun el yazısıyla belirir. Dokunduğu her çiçek de anlamını söyler.</p>
+        <a class="ana" id="ornek">Örneği izle</a></div>
+      <div class="kagit"><p class="not" id="ornek-not" data-gor></p><img src="./dal/gul-fusya.webp" alt="" loading="lazy"><img src="./dal/cipso-beyaz.webp" alt="" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section class="bolum fiyat-bolum" id="fiyat">
+    <div><h2 data-gor>Her dalın <br>fiyatı ortada.</h2><p class="giris" id="fiyat-not"></p></div>
+    <ul class="fiyatlar" id="fiyatlar"></ul>
+  </section>
+
+  <section class="bolum sorular">
+    <h2 data-gor>Aklına takılanlar</h2>
+    <div>
+      <details><summary>Ödemeyi nasıl yapıyorum?</summary><p>Bu site ödeme almaz. Siparişin WhatsApp mesajı olarak açılır, ödemeyi ve teslimatı çiçekçinle konuşursun.</p></details>
+      <details><summary>Gördüğüm tutar kesin mi?</summary><p>Tutar tahminidir. Kesin fiyatı siparişini alınca çiçekçin söyler.</p></details>
+      <details><summary>Buket ekrandakinin aynısı mı olur?</summary><p>Türler, renkler ve dal sayısı senin seçtiğin gibidir. Çiçekler elde bağlandığı için dizilişi biraz değişebilir.</p></details>
+      <details><summary>Notumu kim okuyabilir?</summary><p>Sürpriz linkini açan herkes. Not ve imza linkin içinde durur, siteye kaydedilmez.</p></details>
+      <details><summary>Tasarımım kaybolur mu?</summary><p>Hayır, bu tarayıcıda saklanır. Başka bir cihazda açmak için linkini kopyala.</p></details>
+    </div>
+  </section>
+
+  <footer class="son" id="son">
+    <h2 data-gor>İlk çiçeği <br>sen seç.</h2>
+    <a class="ana" href="#kur">Buketini kur</a>
+    <nav aria-label="Alt menü"><a href="#nasil">Nasıl çalışır</a><a href="#hazir">Hazır buketler</a><a href="#surpriz-not">Sürpriz not</a><a href="#fiyat">Fiyatlar</a><a id="wa" hidden rel="noopener" target="_blank">WhatsApp</a></nav>
+    <div class="bahce" data-gor aria-hidden="true"><div id="arka"></div><p class="dev" id="dev" data-dukkan></p><div id="on"></div></div>
+  </footer>
+</main>
+<main class="kurucu" id="kurucu" hidden>
+  <section class="sahne" id="sahne" aria-label="Buketin">
+    <header>
+      <a class="dukkan" href="#" aria-label="Ana sayfaya dön"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-dukkan></span></a>
+      <h1>Buketini <br>dal dal kur</h1>
+      <p class="ipucu">Çiçeğe dokun, rengini değiştir. Tut, yerini değiştir. Boşluktan çevir.</p>
+    </header>
+    <div class="hazirlar" role="group" aria-labelledby="hazir-ad"><h2 id="hazir-ad">Hazır bir buketle başla</h2><div id="hazirlar"></div></div>
+    <p class="durum" id="durum">Çiçekler hazırlanıyor</p>
+    <div class="aletler">
+      <button id="geri" disabled>Geri al</button>
+      <button id="bosalt">Boşalt</button>
+      <button id="link">Linki kopyala</button>
+      <button id="gorsel">Görseli indir</button>
+    </div>
+    <div class="secim" id="secim" role="dialog" aria-label="Seçili çiçek ya da süs" hidden></div>
+  </section>
+  <section class="panel" aria-label="Tasarım adımları">
+    <nav id="adimlar" aria-label="Adımlar"></nav>
+    <div class="icerik" id="icerik">
+      <div data-adim="cicek" id="liste"></div>
+      <div data-adim="ambalaj" hidden>
+        <fieldset id="sunum"><legend>Nasıl gelsin?</legend></fieldset>
+        <fieldset id="kagit"><legend>Kâğıt rengi</legend></fieldset>
+        <fieldset id="kurdele"><legend>Kurdele rengi</legend></fieldset>
+        <fieldset id="susler"><legend>Süs ekle</legend><p class="kucuk">Bukete eklenince tutup istediğin çiçeğin üstüne taşı.</p></fieldset>
+      </div>
+      <form data-adim="kart" id="form" hidden>
+        <label for="not">Kartta ne yazsın?</label>
+        <textarea id="not" name="not" rows="4" maxlength="140" placeholder="İyi ki doğdun!" aria-describedby="sayac"></textarea>
+        <p class="kucuk"><span id="sayac">140 karakter kaldı</span>. Not da imza da boşsa kart konmaz.</p>
+        <div class="notlar" id="notlar" role="group" aria-label="Hazır notlar"></div>
+        <label for="imza">Karta hangi isim yazılsın?</label>
+        <input id="imza" name="imza" maxlength="30" autocomplete="off" aria-describedby="imza-not">
+        <p class="kucuk" id="imza-not">Sürpriz linkinde de görünür. İsimsiz göndermek için boş bırak.</p>
+        <div class="surpriz">
+          <h2>Sürpriz link</h2>
+          <p>Alıcı linki açınca çiçekler bir bir açar, notun ve imzan el yazısıyla yazılır. Çiçeklere dokununca anlamlarını da görür.</p>
+          <button type="button" id="surpriz">Sürpriz linkini kopyala</button>
+          <button type="button" id="surpriz-bak">Önce ben izleyeyim</button>
+          <p class="kucuk">Notun ve imzan linkin içindedir. Linki eline geçiren herkes okuyabilir.</p>
+        </div>
+        <label for="alici">Kime gidiyor?</label>
+        <input id="alici" name="alici" required autocomplete="off">
+        <label for="tarih">Hangi gün?</label>
+        <input id="tarih" name="tarih" type="date" required>
+        <label for="adres">Teslimat adresi</label>
+        <textarea id="adres" name="adres" rows="3" required autocomplete="off" aria-describedby="adres-not"></textarea>
+        <p class="kucuk" id="adres-not">Adres siteye kaydedilmez, yalnızca WhatsApp mesajında çiçekçine gider.</p>
+        <label for="gonderen">Senin adın (çiçekçi için)</label>
+        <input id="gonderen" name="gonderen" required autocomplete="name">
+      </form>
+    </div>
+    <footer>
+      <p><strong id="tutar"></strong><span id="adet"></span></p>
+      <button class="ana" id="ileri"></button>
+    </footer>
+  </section>
+</main>
+<p class="bildirim" id="bildirim" role="status" aria-live="polite"></p>
+</body>
+</html>
