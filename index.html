@@ -6,9 +6,15 @@
 <title>Buketini kur</title>
 <meta name="description" content="Çiçeklerini seç, buketini 3 boyutlu olarak kur, kartını yaz ve çiçekçine gönder.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 20c-7 0-9-7-7-15 3 2 4 4 7 0 3 4 4 2 7 0 2 8 0 15-7 15z' fill='%23d8392b'/><path d='M16 19v11' stroke='%232f7a3c' stroke-width='3'/></svg>">
-  <script type="module" crossorigin src="./assets/index-CIf_CS_Z.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/siparis-B4gwZYSe.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-DWDcHsiG.css">
+<link rel="preload" href="./cicekler.glb" as="fetch" crossorigin fetchpriority="low">
+<link rel="preload" href="./doku/atlas.jpg" as="image" crossorigin fetchpriority="low">
+<link rel="preload" href="./doku/kagit.jpg" as="image" crossorigin fetchpriority="low">
+  <script type="module" crossorigin src="./assets/index-Bl5aTtXg.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/sekil-CNw-Adc7.js">
+  <link rel="modulepreload" crossorigin href="./assets/dizilim-C3XAAXtB.js">
+  <link rel="modulepreload" crossorigin href="./assets/siparis-B6dDixT0.js">
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-DVGy2Y_0.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-Cwmk8khI.css">
 </head>
 <body>
 <div class="cerceve" aria-hidden="true"></div>
@@ -28,7 +34,7 @@
       <a class="yan" href="#hazir">Hazır buketlere bak</a>
     </div>
     <div class="deneme">
-      <div class="yuva" id="yuva"><canvas id="tuval" role="img" aria-label="Buketin 3 boyutlu görünümü. Aynı değişiklikleri çiçek listesinden de yapabilirsin."></canvas></div>
+      <div class="yuva" id="yuva"><img id="poster" src="./hazir/acilis.webp" alt=""><canvas id="tuval" role="img" aria-label="Buketin 3 boyutlu görünümü. Aynı değişiklikleri çiçek listesinden de yapabilirsin."></canvas></div>
       <p class="toplam" id="toplam" aria-live="polite">Çiçekler hazırlanıyor</p>
       <div class="ekle" id="hizli" role="group" aria-label="Bukete çiçek ekle"></div>
     </div>
@@ -103,10 +109,10 @@
     <div class="icerik" id="icerik">
       <div data-adim="cicek" id="liste"></div>
       <div data-adim="ambalaj" hidden>
+        <fieldset id="susler"><legend>Süs ekle</legend><p class="kucuk">Bukete eklenince tutup istediğin çiçeğin üstüne taşı.</p></fieldset>
         <fieldset id="sunum"><legend>Nasıl gelsin?</legend></fieldset>
         <fieldset id="kagit"><legend>Kâğıt rengi</legend></fieldset>
         <fieldset id="kurdele"><legend>Kurdele rengi</legend></fieldset>
-        <fieldset id="susler"><legend>Süs ekle</legend><p class="kucuk">Bukete eklenince tutup istediğin çiçeğin üstüne taşı.</p></fieldset>
       </div>
       <form data-adim="kart" id="form" hidden>
         <label for="not">Kartta ne yazsın?</label>

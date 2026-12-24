@@ -1,0 +1,1 @@
+import{Hn as e,On as t,_t as n}from"./three.core-DQuZSiB7.js";async function r(){let[r,i]=await Promise.all([`atlas`,`kagit`].map(t=>new e().loadAsync(`./doku/${t}.jpg`)));for(let e of[r,i])e.colorSpace=t,e.anisotropy=8;return r.flipY=!1,i.wrapS=i.wrapT=n,{atlas:r,kagit:i}}export{r as t};
