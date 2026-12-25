@@ -1,0 +1,11 @@
+import{f as e,g,m,n}from"./dukkan-C8nvVFfu.js";import{n as i,t}from"./yazi-DXjJveyZ.js";import{r}from"./siparis-XjJFqFov.js";var s=e=>document.getElementById(e);async function c({t:c,not:l,imza:u}){document.title=`Sana bir buket var | ${n.ad}`,document.body.classList.add(`hediye`),s(`vitrin`).remove(),s(`kurucu`).hidden=!1,s(`kurucu`).innerHTML=`
+    <canvas id="tuval" role="img" aria-label="Sana gelen buket"></canvas>
+    <div class="secim soyle" id="soyle" role="status" hidden></div>
+    <section class="hediye-yazi">
+      <p class="dukkan"></p>
+      <h1>Sana bir <br>buket var</h1>
+      <p id="mektup">Çiçekler geliyor</p>
+      <p id="isim" hidden></p>
+      <p class="gizli" id="diller"></p>
+      <div class="sonra" id="sonra" hidden><button id="tekrar">Tekrar izle</button><a href="${location.pathname}${m(e??`h`).replace(`&`,`&amp;`)}#kur">Sen de bir buket kur</a></div>
+    </section>`,document.querySelector(`.hediye .dukkan`).textContent=n.ad;let d=[...new Map(c.dallar.map(e=>[e.s+e.c,r(e)])).values()];s(`diller`).textContent=`Bu bukette: ${d.map(e=>e.anlam?`${e.ad} (${e.anlam})`:e.ad).join(`, `)}.`;let f=matchMedia(`(min-width: 1024px)`),p=null,o=null,h;function a(){let e=o&&p?.yer(o),g=s(`soyle`),m=s(`tuval`);if(!e)return;let n=f.matches?Math.max(e.y-g.offsetHeight-40,12):m.offsetTop+m.clientHeight-g.offsetHeight-4;g.style.transform=`translate(${Math.min(Math.max(e.x-g.offsetWidth/2,12),m.clientWidth-g.offsetWidth-12)}px, ${n}px)`}function _(e,g=``){if(clearTimeout(h),o=e,p.sec(e),s(`soyle`).hidden=!e,!e)return;let m=r(e),n=(e,g)=>Object.assign(document.createElement(e),{textContent:g});s(`soyle`).replaceChildren(n(`b`,m.ad),n(`span`,m.anlam),n(`small`,g)),a()}let v=()=>{let e=t(s(`isim`),u,t(s(`mektup`),l,p?600:0));s(`sonra`).hidden=!1,s(`sonra`).style.setProperty(`--son`,`${e}ms`),p&&(_(null),h=setTimeout(()=>_(c.dallar.filter(e=>!g[e.s].sus&&r(e).anlam).sort((e,g)=>Math.hypot(e.x,e.y-.3)-Math.hypot(g.x,g.y-.3))[0]??null,`Diğerlerine de dokun`),Math.max(e,1700)+300))};s(`tekrar`).onclick=()=>{p?.tekrar(),v()};try{let e=i(s(`tuval`),{hediye:!0,onSec:e=>_(e),onKare:a,kaydir:e=>f.matches?-e*.2:0});e.guncelle(c),await e.derle(),p=e}catch(e){console.error(e),p=null,s(`tuval`).remove(),s(`diller`).classList.remove(`gizli`)}v()}export{c as ac};
