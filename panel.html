@@ -6,11 +6,12 @@
 <meta name="robots" content="noindex">
 <title>Dükkân paneli</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 20c-7 0-9-7-7-15 3 2 4 4 7 0 3 4 4 2 7 0 2 8 0 15-7 15z' fill='%23d8392b'/><path d='M16 19v11' stroke='%232f7a3c' stroke-width='3'/></svg>">
-  <script type="module" crossorigin src="./assets/panel-DtyyiK0o.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/siparis-CKlDySZe.js">
-  <link rel="modulepreload" crossorigin href="./assets/kayit-DnKXS_ym.js">
+  <script type="module" crossorigin src="./assets/panel-GE6aQXS4.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-BnyTyFZV.js">
+  <link rel="modulepreload" crossorigin href="./assets/siparis-C3ieHR4C.js">
+  <link rel="modulepreload" crossorigin href="./assets/kayit-BSsR74mx.js">
   <link rel="modulepreload" crossorigin href="./assets/resim-0fl9U7uh.js">
-  <link rel="stylesheet" crossorigin href="./assets/panel-BmnHKH-E.css">
+  <link rel="stylesheet" crossorigin href="./assets/panel-DxDtGGKr.css">
   <link rel="stylesheet" crossorigin href="./assets/vitrin-IqK0TjSH.css">
 </head>
 <body>
@@ -32,7 +33,7 @@
   <p class="kucuk">Hesabınız yoksa ya da şifrenizi unuttuysanız size bu adresi veren kişiye yazın.</p>
 </form>
 <div id="yukle" hidden><p role="status"></p><button id="yeniden" hidden>Yeniden dene</button></div>
-<nav hidden aria-label="Bölümler"><a href="#bugun">Bugün</a><a href="#fiyat">Fiyatlar</a><a href="#teslimat">Teslimat</a><a href="#iste">Çiçek iste</a></nav>
+<nav hidden aria-label="Bölümler"><a href="#bugun">Bugün</a><a href="#fiyat">Fiyatlar</a><a href="#teslimat">Teslimat</a><a href="#iste">Çiçek iste</a><a href="#gelen">Gelenler</a></nav>
 <main hidden>
   <section id="bugun">
     <h2>Bugün ne yok?</h2>
@@ -68,6 +69,12 @@
       </form>
       <h3>Bekleyen istekler</h3>
       <ul id="istekler"></ul>
+    </section>
+    <section id="gelen">
+      <h2>Siteden gelenler</h2>
+      <p>Buket kurup “WhatsApp’tan gönder”e basanların sayısı. Mesajı gerçekten gönderip göndermediklerini göremeyiz.</p>
+      <ul id="sayilar"></ul>
+      <p class="kucuk">Yalnızca adet ve hangi linkten geldiği sayılır. Müşterinin adı, adresi ya da notu tutulmaz.</p>
     </section>
   </div>
 </main>
