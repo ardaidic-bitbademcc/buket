@@ -6,20 +6,22 @@
 <meta name="robots" content="noindex">
 <title>Yönetim</title>
 <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/yonetim-CjQV5b_m.js"></script>
+  <script type="module" crossorigin src="./assets/yonetim-7xZ5nIPl.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-BnyTyFZV.js">
-  <link rel="modulepreload" crossorigin href="./assets/dukkan-D6OFfdWN.js">
-  <link rel="modulepreload" crossorigin href="./assets/kayit-DTTe9UJX.js">
-  <link rel="modulepreload" crossorigin href="./assets/giris-CFSKtj_H.js">
-  <link rel="stylesheet" crossorigin href="./assets/giris-BhqO99rj.css">
-  <link rel="stylesheet" crossorigin href="./assets/yonetim-BbcCttN6.css">
+  <link rel="modulepreload" crossorigin href="./assets/siparis-BYcxhzZV.js">
+  <link rel="modulepreload" crossorigin href="./assets/kayit-DbHBd9GX.js">
+  <link rel="modulepreload" crossorigin href="./assets/giris-CInr-58E.js">
+  <link rel="modulepreload" crossorigin href="./assets/resim-0fl9U7uh.js">
+  <link rel="stylesheet" crossorigin href="./assets/giris-DxDtGGKr.css">
+  <link rel="stylesheet" crossorigin href="./assets/yonetim-CNPmcZh1.css">
   <link rel="stylesheet" crossorigin href="./assets/vitrin-IqK0TjSH.css">
 </head>
 <body>
-<header class="ust">
-  <h1>Yönetim</h1>
-  <button class="yan" id="cik" hidden>Çıkış yap</button>
-</header>
+<div id="ust" hidden>
+  <nav id="ana-ust" aria-label="Bölümler"><a href="#bugun">Bugün</a><a href="#dukkanlar">Dükkânlar</a><a href="#sayilar">Sayılar</a><a href="#hesap">Hesabım</a></nav>
+  <header id="dukkan-ust" hidden></header>
+</div>
+<header class="ust" id="kapi"><h1>Yönetim</h1></header>
 <form id="giris" hidden>
   <h2>Giriş yapın</h2>
   <label for="eposta">E-posta</label>
@@ -30,7 +32,6 @@
   <button class="ana">Giriş yap</button>
 </form>
 <div id="yukle" hidden><p role="status"></p><button id="yeniden" hidden>Yeniden dene</button></div>
-<nav hidden aria-label="Bölümler"><a href="#bugun">Bugün</a><a href="#dukkanlar">Dükkânlar</a><a href="#sayilar">Sayılar</a></nav>
 <main id="ekran" hidden></main>
 <div class="kayit" id="kayit" hidden><p id="durum" role="status"></p><button id="geri" hidden>Geri al</button></div>
 </body>
