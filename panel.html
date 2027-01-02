@@ -6,13 +6,13 @@
 <meta name="robots" content="noindex">
 <title>Dükkân paneli</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 20c-7 0-9-7-7-15 3 2 4 4 7 0 3 4 4 2 7 0 2 8 0 15-7 15z' fill='%23d8392b'/><path d='M16 19v11' stroke='%232f7a3c' stroke-width='3'/></svg>">
-  <script type="module" crossorigin src="./assets/panel-D0Yxr91e.js"></script>
+  <script type="module" crossorigin src="./assets/panel-B879s92k.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-BnyTyFZV.js">
   <link rel="modulepreload" crossorigin href="./assets/siparis-BYcxhzZV.js">
-  <link rel="modulepreload" crossorigin href="./assets/kayit-DbHBd9GX.js">
-  <link rel="modulepreload" crossorigin href="./assets/giris-CInr-58E.js">
+  <link rel="modulepreload" crossorigin href="./assets/kayit-CjDhbx-a.js">
+  <link rel="modulepreload" crossorigin href="./assets/giris-_h9JC6VZ.js">
   <link rel="modulepreload" crossorigin href="./assets/resim-0fl9U7uh.js">
-  <link rel="stylesheet" crossorigin href="./assets/giris-DxDtGGKr.css">
+  <link rel="stylesheet" crossorigin href="./assets/giris-91G2xxNd.css">
   <link rel="stylesheet" crossorigin href="./assets/vitrin-IqK0TjSH.css">
 </head>
 <body>
@@ -34,8 +34,28 @@
   <p class="kucuk">Hesabınız yoksa ya da şifrenizi unuttuysanız size bu adresi veren kişiye yazın.</p>
 </form>
 <div id="yukle" hidden><p role="status"></p><button id="yeniden" hidden>Yeniden dene</button></div>
-<nav hidden aria-label="Bölümler"><a href="#bugun">Bugün</a><a href="#fiyat">Fiyatlar</a><a href="#teslimat">Teslimat</a><a href="#iste">Çiçek iste</a><a href="#gelen">Gelenler</a></nav>
+<nav hidden aria-label="Bölümler"><a href="#siparis">Sipariş</a><a href="#bugun">Bugün</a><a href="#fiyat">Fiyatlar</a><a href="#teslimat">Teslimat</a><a href="#iste">Çiçek iste</a></nav>
 <main hidden>
+  <section id="siparis">
+    <h2>Sipariş oldu mu?</h2>
+    <p>Siteden ya da reklamdan gelen mesaj satışa dönünce buraya işaretleyin. Hangi linkin ve reklamın işe yaradığını böyle görürüz.</p>
+    <form id="satis-form">
+      <fieldset><legend>Nereden geldi?</legend><div id="kaynaklar"></div></fieldset>
+      <p class="kucuk">Siteden gelen mesajın en sonunda parantez içinde yazar.</p>
+      <div class="tutar"><label for="satis-tutar">Tutarı (isteğe bağlı)</label><span class="tl"><input id="satis-tutar" inputmode="numeric" autocomplete="off" enterkeyhint="done" maxlength="10" aria-describedby="satis-hata">TL</span></div>
+      <label class="sec"><input type="checkbox" id="yeni-musteri">Bizden ilk kez alıyor</label>
+      <p class="hata" id="satis-hata" role="alert"></p>
+      <button class="ana">Sipariş oldu</button>
+      <p class="kucuk">Müşterinin adını, telefonunu ya da adresini yazmayın; tutulmaz.</p>
+    </form>
+    <div>
+      <h3>Aylara göre</h3>
+      <ul id="sayilar"></ul>
+      <p class="kucuk">Geçen: sitede “WhatsApp’tan gönder”e basan. Mesajı gönderip göndermediğini göremeyiz.</p>
+      <h3 id="son-baslik">Son işaretledikleriniz</h3>
+      <ul id="satislar"></ul>
+    </div>
+  </section>
   <section id="bugun">
     <h2>Bugün ne yok?</h2>
     <p>Kapattığınız ürün, siz yeniden açana kadar sitede ve hazır buketlerde görünmez. Yalnızca bir renk yoksa o renge dokunun.</p>
@@ -70,12 +90,6 @@
       </form>
       <h3>Bekleyen istekler</h3>
       <ul id="istekler"></ul>
-    </section>
-    <section id="gelen">
-      <h2>Siteden gelenler</h2>
-      <p>Buket kurup “WhatsApp’tan gönder”e basanların sayısı. Mesajı gerçekten gönderip göndermediklerini göremeyiz.</p>
-      <ul id="sayilar"></ul>
-      <p class="kucuk">Yalnızca adet sayılır. Müşterinin adı, adresi ya da notu tutulmaz.</p>
     </section>
   </div>
 </main>
